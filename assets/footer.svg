@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Let's build something reliable">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1530"/><stop offset="1" stop-color="#1b1b45"/></linearGradient>
+<radialGradient id="m" cx=".35" cy=".3"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#e3c27a"/></radialGradient>
+<clipPath id="r"><rect width="1000" height="170" rx="22"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="1000" height="170" fill="url(#bg)"/>
+<circle cx="500" cy="190" r="120" fill="url(#m)" opacity=".9"/>
+<path d="M0,128 C250,100 420,150 640,126 C820,106 920,138 1000,120 L1000,170 L0,170Z" fill="#070b18"/>
+<text x="500" y="62" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="1">Let's build something reliable.</text>
+<text x="500" y="92" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#9fb4d9">amralshabasy10@gmail.com</text></g>
+<rect x=".75" y=".75" width="998.5" height="168.5" rx="22" fill="none" stroke="#2a3a6d"/></svg>
