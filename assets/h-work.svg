@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="62" viewBox="0 0 1000 62" role="img" aria-label="How I work">
-<style>.dr{stroke-dasharray:1000;stroke-dashoffset:1000;animation:dr 1.6s ease forwards}@keyframes dr{to{stroke-dashoffset:0}}</style>
-<circle cx="8" cy="30" r="5" fill="#e0b872"/>
-<text x="26" y="40" font-family="Georgia,'Times New Roman',serif" font-size="32" font-weight="700" fill="#f1e9d9">How I work</text>
-<line class="dr" x1="234" y1="31" x2="996" y2="31" stroke="#343b44" stroke-width="2" stroke-linecap="round"/></svg>
