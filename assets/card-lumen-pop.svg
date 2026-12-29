@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 245" width="420" height="245">
+  <defs>
+    <pattern id="d-blue" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#FFFFFF" opacity="0.22"/>
+    </pattern>
+    <style>
+      .ct { font-family: 'Fredoka', 'Arial Rounded MT Bold', sans-serif; font-weight: 900; fill: #FFFFFF; }
+      .cd { font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; font-weight: 600; fill: #F8FAFC; }
+      .pl { font-family: 'Fredoka', sans-serif; font-weight: 800; font-size: 12px; fill: #111111; }
+      @keyframes fl { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .b { animation: fl 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="14" y="14" width="396" height="221" rx="24" fill="#111111"/>
+  <rect x="6" y="6" width="396" height="221" rx="24" fill="#2979FF" stroke="#111111" stroke-width="4.5"/>
+  <rect x="6" y="6" width="396" height="221" rx="24" fill="url(#d-blue)"/>
+  <g class="b">
+    <rect x="276" y="22" width="106" height="28" rx="14" fill="#FFD600" stroke="#111111" stroke-width="3"/>
+    <text x="329" y="40" text-anchor="middle" class="pl">NASA DATA</text>
+  </g>
+  <text x="28" y="60" font-size="34" class="ct">LUMEN</text>
+  <text x="28" y="96" font-size="15.5" class="cd">Sun &amp; Earth visibility across five lunar</text>
+  <text x="28" y="118" font-size="15.5" class="cd">landing sites with automated NASA</text>
+  <text x="28" y="140" font-size="15.5" class="cd">pipelines &amp; JPL Horizons API.</text>
+  <rect x="28" y="176" width="76" height="28" rx="14" fill="#FFFDF7" stroke="#111111" stroke-width="2.5"/>
+  <text x="66" y="194" text-anchor="middle" class="pl">Python</text>
+  <rect x="114" y="176" width="96" height="28" rx="14" fill="#FFFDF7" stroke="#111111" stroke-width="2.5"/>
+  <text x="162" y="194" text-anchor="middle" class="pl">TypeScript</text>
+  <rect x="220" y="176" width="92" height="28" rx="14" fill="#FFD600" stroke="#111111" stroke-width="2.5"/>
+  <text x="266" y="194" text-anchor="middle" class="pl">29 Tests</text>
+</svg>

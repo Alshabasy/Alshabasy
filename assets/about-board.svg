@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185">
+  <style>
+    .body { font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; font-weight: 600; font-size: 14.5px; fill: #222222; }
+    .num { font-family: 'Fredoka', 'Arial Rounded MT Bold', sans-serif; font-weight: 900; font-size: 28px; fill: #111111; }
+    .lbl { font-family: 'Fredoka', sans-serif; font-weight: 800; font-size: 11px; fill: #111111; }
+  </style>
+  <rect x="12" y="12" width="880" height="165" rx="22" fill="#111111"/>
+  <rect x="4" y="4" width="880" height="165" rx="22" fill="#FFFDF7" stroke="#111111" stroke-width="4.5"/>
+  <rect x="28" y="24" width="120" height="28" rx="14" fill="#FFD600" stroke="#111111" stroke-width="2.5"/>
+  <text x="88" y="43" text-anchor="middle" class="lbl" font-size="12">ABOUT ME</text>
+  <text x="28" y="78" class="body">I'm a CS student graduating June 2029 who likes building software</text>
+  <text x="28" y="100" class="body">from start to finish: relational databases, APIs, and production UI.</text>
+  <text x="28" y="122" class="body">I write tests for the parts that need to be right, and I measure</text>
+  <text x="28" y="144" class="body">performance before trying to improve it.</text>
+  <g transform="translate(520, 22)">
+    <rect x="4" y="4" width="160" height="58" rx="14" fill="#111111"/>
+    <rect x="0" y="0" width="160" height="58" rx="14" fill="#2979FF" stroke="#111111" stroke-width="3"/>
+    <text x="80" y="30" text-anchor="middle" class="num" fill="#FFFFFF">4</text>
+    <text x="80" y="48" text-anchor="middle" class="lbl" fill="#FFFFFF">SHIPPED PROJECTS</text>
+  </g>
+  <g transform="translate(698, 22)">
+    <rect x="4" y="4" width="160" height="58" rx="14" fill="#111111"/>
+    <rect x="0" y="0" width="160" height="58" rx="14" fill="#FF52A2" stroke="#111111" stroke-width="3"/>
+    <text x="80" y="30" text-anchor="middle" class="num" fill="#FFFFFF">63+</text>
+    <text x="80" y="48" text-anchor="middle" class="lbl" fill="#FFFFFF">AUTOMATED TESTS</text>
+  </g>
+  <g transform="translate(520, 94)">
+    <rect x="4" y="4" width="160" height="58" rx="14" fill="#111111"/>
+    <rect x="0" y="0" width="160" height="58" rx="14" fill="#FFD600" stroke="#111111" stroke-width="3"/>
+    <text x="80" y="30" text-anchor="middle" class="num">518</text>
+    <text x="80" y="48" text-anchor="middle" class="lbl">REQUESTS AUDITED</text>
+  </g>
+  <g transform="translate(698, 94)">
+    <rect x="4" y="4" width="160" height="58" rx="14" fill="#111111"/>
+    <rect x="0" y="0" width="160" height="58" rx="14" fill="#7C3AED" stroke="#111111" stroke-width="3"/>
+    <text x="80" y="30" text-anchor="middle" class="num" fill="#FFFFFF">4×</text>
+    <text x="80" y="48" text-anchor="middle" class="lbl" fill="#FFFFFF">FASTER PAGE LOAD</text>
+  </g>
+</svg>

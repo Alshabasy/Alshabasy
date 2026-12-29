@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84">
+  <style>
+    .t { font-family: 'Fredoka', 'Arial Rounded MT Bold', sans-serif; font-weight: 900; font-size: 20px; fill: #FFFFFF; }
+    .s { font-family: 'Fredoka', sans-serif; font-weight: 800; font-size: 13px; fill: #FFD600; }
+  </style>
+  <rect x="12" y="10" width="880" height="66" rx="20" fill="#111111"/>
+  <rect x="4" y="4" width="880" height="66" rx="20" fill="#7C3AED" stroke="#111111" stroke-width="4.5"/>
+  <text x="444" y="36" text-anchor="middle" class="t">THANKS FOR STOPPING BY!</text>
+  <text x="444" y="56" text-anchor="middle" class="s">amralshabasy10@gmail.com  •  OPEN TO SOFTWARE ENGINEERING INTERNSHIPS</text>
+</svg>

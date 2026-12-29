@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 155" width="900" height="155">
+  <style>
+    .t { font-family: 'Fredoka', 'Arial Rounded MT Bold', sans-serif; font-weight: 900; font-size: 18px; fill: #111111; }
+    .d { font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; font-weight: 600; font-size: 13.5px; fill: #222222; }
+  </style>
+  <rect x="10" y="12" width="276" height="132" rx="18" fill="#111111"/>
+  <rect x="4" y="6" width="276" height="132" rx="18" fill="#FFD600" stroke="#111111" stroke-width="4"/>
+  <text x="24" y="40" class="t">1. TEST WHAT MATTERS</text>
+  <text x="24" y="70" class="d">pytest, Vitest &amp; Pest checks</text>
+  <text x="24" y="92" class="d">against outside reference data</text>
+  <text x="24" y="114" class="d">whenever possible.</text>
+  <rect x="316" y="12" width="276" height="132" rx="18" fill="#111111"/>
+  <rect x="310" y="6" width="276" height="132" rx="18" fill="#38BDF8" stroke="#111111" stroke-width="4"/>
+  <text x="330" y="40" class="t">2. MEASURE FIRST</text>
+  <text x="330" y="70" class="d">On Z-Pets, load time dropped</text>
+  <text x="330" y="92" class="d">3.2s → 0.8s after fixing</text>
+  <text x="330" y="114" class="d">repeated database queries.</text>
+  <rect x="622" y="12" width="272" height="132" rx="18" fill="#111111"/>
+  <rect x="616" y="6" width="272" height="132" rx="18" fill="#FF52A2" stroke="#111111" stroke-width="4"/>
+  <text x="636" y="40" class="t" fill="#FFFFFF">3. KEEP IT RUNNABLE</text>
+  <text x="636" y="70" class="d" fill="#FFFFFF">Clear README setup steps</text>
+  <text x="636" y="92" class="d" fill="#FFFFFF">plus automated tests running</text>
+  <text x="636" y="114" class="d" fill="#FFFFFF">in CI on the live store.</text>
+</svg>

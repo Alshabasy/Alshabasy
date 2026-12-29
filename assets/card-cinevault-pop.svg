@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 245" width="420" height="245">
+  <defs>
+    <pattern id="d-pnk" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#FFFFFF" opacity="0.22"/>
+    </pattern>
+    <style>
+      .ct { font-family: 'Fredoka', 'Arial Rounded MT Bold', sans-serif; font-weight: 900; fill: #FFFFFF; }
+      .cd { font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; font-weight: 600; fill: #F8FAFC; }
+      .pl { font-family: 'Fredoka', sans-serif; font-weight: 800; font-size: 12px; fill: #111111; }
+      @keyframes fl { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .b { animation: fl 3.4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="14" y="14" width="396" height="221" rx="24" fill="#111111"/>
+  <rect x="6" y="6" width="396" height="221" rx="24" fill="#FF52A2" stroke="#111111" stroke-width="4.5"/>
+  <rect x="6" y="6" width="396" height="221" rx="24" fill="url(#d-pnk)"/>
+  <g class="b">
+    <rect x="280" y="22" width="102" height="28" rx="14" fill="#FFD600" stroke="#111111" stroke-width="3"/>
+    <text x="331" y="40" text-anchor="middle" class="pl">AI + OMDb</text>
+  </g>
+  <text x="28" y="60" font-size="34" class="ct">CineVault</text>
+  <text x="28" y="96" font-size="15.5" class="cd">AI movie discovery app with Firebase</text>
+  <text x="28" y="118" font-size="15.5" class="cd">auth, Vercel AI SDK, OpenRouter, and</text>
+  <text x="28" y="140" font-size="15.5" class="cd">Zod-validated search tools.</text>
+  <rect x="28" y="176" width="76" height="28" rx="14" fill="#FFFDF7" stroke="#111111" stroke-width="2.5"/>
+  <text x="66" y="194" text-anchor="middle" class="pl">React</text>
+  <rect x="114" y="176" width="84" height="28" rx="14" fill="#FFFDF7" stroke="#111111" stroke-width="2.5"/>
+  <text x="156" y="194" text-anchor="middle" class="pl">Node.js</text>
+  <rect x="208" y="176" width="90" height="28" rx="14" fill="#FFD600" stroke="#111111" stroke-width="2.5"/>
+  <text x="253" y="194" text-anchor="middle" class="pl">Firebase</text>
+</svg>
